@@ -1,5 +1,10 @@
 name: Validation
-on: [push, pull_request]
+on:
+  push:
+    # Dependabot npm updates run the same Windows checks on the pull request.
+    branches-ignore: ['dependabot/npm_and_yarn/**']
+    tags: ['**']
+  pull_request:
 permissions:
   contents: read
 jobs:
